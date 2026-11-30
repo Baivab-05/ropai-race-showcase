@@ -1,2 +1,5 @@
-# ropai-race-showcase
-Public overview of Ropai Race, a Nepali planting game by Pixelvora Labs. Source code and configuration stay private.
+# Ropai Race
+
+A Nepali game about planting, created by Pixelvora Labs.
+
+This public repository is a project overview only. The game source code and configuration remain private.
